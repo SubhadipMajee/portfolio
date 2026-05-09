@@ -931,9 +931,27 @@ footer {
   .hero-pre { font-size: 0.78rem; }
 
   .hero-name {
-    font-size: 3.2rem;
-    display: block;
-  }
+  font-size: 2.4rem;
+  display: block;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+.hero-actions {
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.btn-primary,
+.btn-ghost,
+.btn-resume {
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  justify-content: center;
+}
 
   .hero-title { font-size: 0.9rem; }
 
